@@ -1,0 +1,16 @@
+To: logistics@northgate.example
+From: client-success@swiftship.example
+Subject: Proactive Update on Shipment ORD-1025 — Northgate Retail
+
+Hi Northgate Retail Team,
+
+I'm reaching out directly about shipment ORD-1025 (Dallas, TX to Atlanta, GA), which was promised for delivery by December 29, 2026 at 4:00 AM UTC. As of December 31, 2026 at 12:00 PM UTC, it is 56.0 hours past that window and has not yet arrived.
+
+Latest carrier update: Delayed at Regional Transfer Hub on December 29, 2026 at 12:00 AM UTC.
+What we're doing now: We have escalated ORD-1025 with Apex Freight operations to confirm exact location and expedite delivery. Under your Enterprise tier, we have also logged a provisional service credit of $1,290.00 pending final confirmation.
+
+Next update: We will follow up with a confirmed ETA within 4 hours.
+
+Best regards,
+Client Operations
+SwiftShip Logistics

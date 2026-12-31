@@ -1,0 +1,55 @@
+{
+  "as_of_utc": "2026-12-31T12:00:00Z",
+  "fx_rates_effective_date": "2026-12-31",
+  "assumptions_note": "SLA penalty %, stall reserve %, and flat conflict/investigation fees are illustrative configured assumptions pending Week 2 carrier MSA confirmation.",
+  "stall_threshold_hours": 48,
+  "fx_rates_to_usd": {
+    "USD": "1.00",
+    "EUR": "1.08",
+    "GBP": "1.27",
+    "CAD": "0.74",
+    "INR": "0.012"
+  },
+  "sla_penalty_rates": {
+    "Enterprise": "0.15",
+    "Standard": "0.08"
+  },
+  "sla_penalty_min_usd": {
+    "Enterprise": "150.00",
+    "Standard": "50.00"
+  },
+  "stall_reserve_rates": {
+    "Enterprise": "0.10",
+    "Standard": "0.05"
+  },
+  "carriers": {
+    "APEX": {
+      "name": "Apex Freight",
+      "contact_email": "billing-disputes@apexfreight.example",
+      "sla_tolerance_hours": 0,
+      "billing_tolerance_pct": 0.02,
+      "billing_tolerance_min_cents": 500
+    },
+    "METRO": {
+      "name": "MetroXpress",
+      "contact_email": "claims@metroxpress.example",
+      "sla_tolerance_hours": 0,
+      "billing_tolerance_pct": 0.02,
+      "billing_tolerance_min_cents": 500
+    },
+    "NORTH": {
+      "name": "NorthStar Logistics",
+      "contact_email": "ar-team@northstarlogistics.example",
+      "sla_tolerance_hours": 0,
+      "billing_tolerance_pct": 0.02,
+      "billing_tolerance_min_cents": 500
+    },
+    "VORTEX": {
+      "name": "Vortex Courier",
+      "contact_email": "disputes@vortexcourier.example",
+      "sla_tolerance_hours": 0,
+      "billing_tolerance_pct": 0.02,
+      "billing_tolerance_min_cents": 500
+    }
+  }
+}

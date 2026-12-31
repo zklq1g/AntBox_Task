@@ -1,0 +1,290 @@
+{
+  "run_id": "RUN-202612311200",
+  "as_of_utc": "2026-12-31T12:00:00Z",
+  "total_orders": 60,
+  "total_tracking_events": 220,
+  "total_invoices": 64,
+  "total_quarantined_open": 10,
+  "total_quarantined_replayed": 0,
+  "total_exceptions": 43,
+  "total_at_risk_cents": 2123350,
+  "total_at_risk_usd": "$21,233.50",
+  "sla_breach_count": 12,
+  "sla_breach_rate_pct": 22.22,
+  "overcharge_count": 15,
+  "overcharge_total_cents": 656750,
+  "overcharge_total_usd": "$6,567.50",
+  "stalled_count": 8,
+  "orphan_conflict_count": 8,
+  "by_exception_type": [
+    {
+      "exception_type": "SLA_BREACH",
+      "label": "SLA Breach",
+      "count": 12,
+      "dollar_impact_cents": 920000,
+      "dollar_impact_usd": "$9,200.00"
+    },
+    {
+      "exception_type": "BILLING_OVERCHARGE",
+      "label": "Billing Overcharge",
+      "count": 15,
+      "dollar_impact_cents": 656750,
+      "dollar_impact_usd": "$6,567.50"
+    },
+    {
+      "exception_type": "ORPHAN_OR_CONFLICT",
+      "label": "Orphan or Conflict",
+      "count": 8,
+      "dollar_impact_cents": 410600,
+      "dollar_impact_usd": "$4,106.00"
+    },
+    {
+      "exception_type": "STALLED_SHIPMENT",
+      "label": "Stalled Shipment",
+      "count": 8,
+      "dollar_impact_cents": 136000,
+      "dollar_impact_usd": "$1,360.00"
+    }
+  ],
+  "by_carrier": [
+    {
+      "carrier": "APEX",
+      "carrier_name": "Apex Freight",
+      "count": 13,
+      "dollar_impact_cents": 889300,
+      "dollar_impact_usd": "$8,893.00"
+    },
+    {
+      "carrier": "METRO",
+      "carrier_name": "MetroXpress",
+      "count": 12,
+      "dollar_impact_cents": 530000,
+      "dollar_impact_usd": "$5,300.00"
+    },
+    {
+      "carrier": "NORTH",
+      "carrier_name": "NorthStar Logistics",
+      "count": 10,
+      "dollar_impact_cents": 474350,
+      "dollar_impact_usd": "$4,743.50"
+    },
+    {
+      "carrier": "VORTEX",
+      "carrier_name": "Vortex Courier",
+      "count": 8,
+      "dollar_impact_cents": 229700,
+      "dollar_impact_usd": "$2,297.00"
+    }
+  ],
+  "by_tier": [
+    {
+      "customer_tier": "Enterprise",
+      "count": 19,
+      "sla_breaches": 6,
+      "dollar_impact_cents": 1394250,
+      "dollar_impact_usd": "$13,942.50"
+    },
+    {
+      "customer_tier": "Standard",
+      "count": 19,
+      "sla_breaches": 6,
+      "dollar_impact_cents": 601500,
+      "dollar_impact_usd": "$6,015.00"
+    },
+    {
+      "customer_tier": "Unknown",
+      "count": 5,
+      "sla_breaches": 0,
+      "dollar_impact_cents": 127600,
+      "dollar_impact_usd": "$1,276.00"
+    }
+  ],
+  "top_3_fixes": [
+    {
+      "rank": 1,
+      "fix_id": "SLA_RECOVERY_PROGRAM",
+      "title": "Enforce SLA escalation & backup lane shifts on late carriers",
+      "exception_count": 12,
+      "dollar_impact_cents": 920000,
+      "dollar_impact_usd": "$9,200.00",
+      "share_of_total_pct": 43.3,
+      "carriers": [
+        "APEX",
+        "METRO",
+        "NORTH",
+        "VORTEX"
+      ],
+      "carrier_breakdown": [
+        {
+          "carrier": "APEX",
+          "dollar_impact_cents": 613800,
+          "dollar_impact_usd": "$6,138.00"
+        },
+        {
+          "carrier": "METRO",
+          "dollar_impact_cents": 231000,
+          "dollar_impact_usd": "$2,310.00"
+        },
+        {
+          "carrier": "NORTH",
+          "dollar_impact_cents": 56000,
+          "dollar_impact_usd": "$560.00"
+        },
+        {
+          "carrier": "VORTEX",
+          "dollar_impact_cents": 19200,
+          "dollar_impact_usd": "$192.00"
+        }
+      ],
+      "sample_order_ids": [
+        "ORD-1023",
+        "ORD-1024",
+        "ORD-1025",
+        "ORD-1026",
+        "ORD-1027"
+      ]
+    },
+    {
+      "rank": 2,
+      "fix_id": "RATE_CARD_VALIDATION",
+      "title": "Automate pre-payment rate-card validation against carrier MSAs",
+      "exception_count": 8,
+      "dollar_impact_cents": 399250,
+      "dollar_impact_usd": "$3,992.50",
+      "share_of_total_pct": 18.8,
+      "carriers": [
+        "APEX",
+        "METRO",
+        "NORTH",
+        "VORTEX"
+      ],
+      "carrier_breakdown": [
+        {
+          "carrier": "METRO",
+          "dollar_impact_cents": 198000,
+          "dollar_impact_usd": "$1,980.00"
+        },
+        {
+          "carrier": "APEX",
+          "dollar_impact_cents": 100500,
+          "dollar_impact_usd": "$1,005.00"
+        },
+        {
+          "carrier": "NORTH",
+          "dollar_impact_cents": 62250,
+          "dollar_impact_usd": "$622.50"
+        },
+        {
+          "carrier": "VORTEX",
+          "dollar_impact_cents": 38500,
+          "dollar_impact_usd": "$385.00"
+        }
+      ],
+      "sample_order_ids": [
+        "ORD-1041",
+        "ORD-1043",
+        "ORD-1042",
+        "ORD-1044",
+        "ORD-1045"
+      ]
+    },
+    {
+      "rank": 3,
+      "fix_id": "STATUS_CONFLICT_AUDIT",
+      "title": "Add cross-system status, POD, & clock checks before approving payouts",
+      "exception_count": 3,
+      "dollar_impact_cents": 283000,
+      "dollar_impact_usd": "$2,830.00",
+      "share_of_total_pct": 13.3,
+      "carriers": [
+        "NORTH",
+        "VORTEX"
+      ],
+      "carrier_breakdown": [
+        {
+          "carrier": "NORTH",
+          "dollar_impact_cents": 215000,
+          "dollar_impact_usd": "$2,150.00"
+        },
+        {
+          "carrier": "VORTEX",
+          "dollar_impact_cents": 68000,
+          "dollar_impact_usd": "$680.00"
+        }
+      ],
+      "sample_order_ids": [
+        "ORD-1052",
+        "ORD-1060",
+        "ORD-1059"
+      ]
+    }
+  ],
+  "top_3_exceptions": [
+    {
+      "exception_id": "EXC-CONF-ORD-1052-PHANTOM",
+      "run_id": "RUN-202612311200",
+      "order_id": "ORD-1052",
+      "exception_type": "ORPHAN_OR_CONFLICT",
+      "sub_type": "PHANTOM_DELIVERY_ON_CANCELLED",
+      "carrier": "NORTH",
+      "customer_tier": "Standard",
+      "customer_name": "Cedar & Co.",
+      "severity": "HIGH",
+      "dollar_impact_cents": 210000,
+      "contracted_amount_cents": 18000,
+      "invoiced_amount_cents": null,
+      "promised_delivery_utc": "2026-12-24T23:59:59Z",
+      "actual_or_latest_ts_utc": "2026-12-23T02:00:00Z",
+      "delay_or_stall_hours": null,
+      "related_record_id": "EVT-0194",
+      "summary": "Order ORD-1052 is CANCELLED in ERP but Delivered at 2026-12-23T02:00:00Z.",
+      "root_cause_note": "ERP marks ORD-1052 CANCELLED, contradicting carrier webhook EVT-0194 reporting Delivered at 2026-12-23T02:00:00Z. Unbilled phantom shipment exposure equals order value $2,100.00.",
+      "recommended_fix": "Verify signed proof of delivery with customer and confirm whether shipment should be reinvoiced or recovered.",
+      "created_at": "2026-12-31T10:41:28Z"
+    },
+    {
+      "exception_id": "EXC-SLA-ORD-1023",
+      "run_id": "RUN-202612311200",
+      "order_id": "ORD-1023",
+      "exception_type": "SLA_BREACH",
+      "sub_type": "LATE_DELIVERY",
+      "carrier": "APEX",
+      "customer_tier": "Enterprise",
+      "customer_name": "Meridian Industrial",
+      "severity": "HIGH",
+      "dollar_impact_cents": 186000,
+      "contracted_amount_cents": 48000,
+      "invoiced_amount_cents": 48000,
+      "promised_delivery_utc": "2026-12-26T23:59:59Z",
+      "actual_or_latest_ts_utc": "2026-12-28T17:59:59Z",
+      "delay_or_stall_hours": 42.0,
+      "related_record_id": "EVT-0093",
+      "summary": "Enterprise order ORD-1023 delivered 42.0h late ($1,860.00 SLA risk).",
+      "root_cause_note": "Order ORD-1023 (Enterprise, value $12,400.00) promised delivery by 2026-12-26T23:59:59Z via APEX, but Delivered event EVT-0093 logged 2026-12-28T17:59:59Z (42.0 hours past SLA). Contracted freight: $480.00; invoiced: $480.00.",
+      "recommended_fix": "File SLA credit claim with Apex Freight and shift Enterprise volume to backup carrier.",
+      "created_at": "2026-12-31T10:41:28Z"
+    },
+    {
+      "exception_id": "EXC-SLA-ORD-1024",
+      "run_id": "RUN-202612311200",
+      "order_id": "ORD-1024",
+      "exception_type": "SLA_BREACH",
+      "sub_type": "LATE_DELIVERY",
+      "carrier": "APEX",
+      "customer_tier": "Enterprise",
+      "customer_name": "ApexBio Labs",
+      "severity": "HIGH",
+      "dollar_impact_cents": 162000,
+      "contracted_amount_cents": 44000,
+      "invoiced_amount_cents": 44000,
+      "promised_delivery_utc": "2026-12-27T23:59:59Z",
+      "actual_or_latest_ts_utc": "2026-12-29T06:59:59Z",
+      "delay_or_stall_hours": 31.0,
+      "related_record_id": "EVT-0098",
+      "summary": "Enterprise order ORD-1024 delivered 31.0h late ($1,620.00 SLA risk).",
+      "root_cause_note": "Order ORD-1024 (Enterprise, value $10,800.00) promised delivery by 2026-12-27T23:59:59Z via APEX, but Delivered event EVT-0098 logged 2026-12-29T06:59:59Z (31.0 hours past SLA). Contracted freight: $440.00; invoiced: $440.00.",
+      "recommended_fix": "File SLA credit claim with Apex Freight and shift Enterprise volume to backup carrier.",
+      "created_at": "2026-12-31T10:41:28Z"
+    }
+  ]
+}

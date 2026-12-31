@@ -1,0 +1,27 @@
+To: billing-disputes@apexfreight.example
+From: ap-reconciliation@swiftship.example
+Subject: Invoice Holds & SLA Credit Review — Apex Freight ($8,763.00 Total)
+
+Hi Apex Freight Billing & Operations Team,
+
+In our account reconciliation as of December 31, 2026 at 12:00 PM UTC, we flagged 10 open items totaling $8,763.00, grouped below into payment holds and SLA credit claims:
+
+A. Invoices on Payment Hold ($2,625.00)
+- ORD-1043 (INV-0043): Billed above contracted rate — Contracted: $410.00, Invoiced: $1,180.00, Amount held: $770.00
+- ORD-9901 (INV-0063): Invoice has no matching ERP order — Contracted: Not recorded, Invoiced: $640.00, Amount held: $640.00
+- ORD-1050 (INV-0050): Invoice billed for a cancelled order — Contracted: $0.00, Invoiced: $560.00, Amount held: $560.00
+- ORD-1055 (INV-0053B): Duplicate freight invoice under a new invoice number — Contracted: $420.00, Invoiced: $420.00, Amount held: $420.00
+- ORD-1047 (INV-0047): Billed above contracted rate — Contracted: $190.00, Invoiced: $425.00, Amount held: $235.00
+
+B. Service-Level Credit Claims ($6,138.00)
+- ORD-1023: Late delivery past SLA window (December 28, 2026 at 5:59 PM UTC) — Contracted freight: $480.00, Credit requested: $1,860.00
+- ORD-1024: Late delivery past SLA window (December 29, 2026 at 6:59 AM UTC) — Contracted freight: $440.00, Credit requested: $1,620.00
+- ORD-1025: Overdue and still not delivered (December 29, 2026 at 12:00 AM UTC) — Contracted freight: $390.00, Credit requested: $1,290.00
+- ORD-1026: Late delivery past SLA window (December 31, 2026 at 4:59 AM UTC) — Contracted freight: $360.00, Credit requested: $1,080.00
+- ORD-1033: Late delivery past SLA window (December 29, 2026 at 8:59 AM UTC) — Contracted freight: $230.00, Credit requested: $288.00
+
+Please share corrected invoices, credit notes, or proof-of-delivery documentation within 5 business days. Section A invoices remain on hold pending resolution; Section B claims are subject to confirmation against our master service agreement.
+
+Best regards,
+Operations & Accounts Payable
+SwiftShip Logistics

@@ -1,0 +1,722 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "16/12/2026",
+    "currency": "USD",
+    "amount": "216.25",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 17, 2026",
+    "currency": "",
+    "amount": "$252.90",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "ORD-1003",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/18",
+    "currency": "EUR",
+    "amount": "263,89",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "ORD-1004",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-19",
+    "currency": "",
+    "amount": "CA$437.57",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "ORD-1005",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-20T18:00:00Z",
+    "currency": "GBP",
+    "amount": "279.53",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "",
+    "amount": "$180.00",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "ORD-1007",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 22, 2026",
+    "currency": "USD",
+    "amount": "216.25",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "ORD-1008",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/23",
+    "currency": "",
+    "amount": "$252.90",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-24",
+    "currency": "EUR",
+    "amount": "263,89",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "ORD-1010",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-15T04:00:00Z",
+    "currency": "",
+    "amount": "CA$437.57",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "16/12/2026",
+    "currency": "GBP",
+    "amount": "279.53",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "ORD-1012",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 17, 2026",
+    "currency": "",
+    "amount": "$180.00",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "ORD-1013",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/18",
+    "currency": "USD",
+    "amount": "216.25",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "ORD-1014",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-19",
+    "currency": "",
+    "amount": "$252.90",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "ORD-1015",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-20T12:00:00Z",
+    "currency": "EUR",
+    "amount": "263,89",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "ORD-1016",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "",
+    "amount": "CA$437.57",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1017",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 22, 2026",
+    "currency": "GBP",
+    "amount": "279.53",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1018",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/23",
+    "currency": "",
+    "amount": "$180.00",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "ORD-1019",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-24",
+    "currency": "USD",
+    "amount": "216.25",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "ORD-1020",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-15T07:00:00Z",
+    "currency": "",
+    "amount": "$252.90",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "ORD-1021",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "16/12/2026",
+    "currency": "EUR",
+    "amount": "263,89",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "ORD-1022",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 17, 2026",
+    "currency": "",
+    "amount": "CA$437.57",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "ORD-1023",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/29",
+    "currency": "USD",
+    "amount": "480.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "ORD-1024",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-29",
+    "currency": "USD",
+    "amount": "440.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "ORD-1025",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-26T04:00:00Z",
+    "currency": "USD",
+    "amount": "390.00",
+    "notes": "Freight billed upfront"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "ORD-1026",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "31/12/2026",
+    "currency": "USD",
+    "amount": "360.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1027",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 30, 2026",
+    "currency": "USD",
+    "amount": "310.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "ORD-1028",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/30",
+    "currency": "USD",
+    "amount": "290.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "ORD-1029",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-27",
+    "currency": "USD",
+    "amount": "240.00",
+    "notes": "Freight billed upfront"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-29T06:59:59Z",
+    "currency": "USD",
+    "amount": "210.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "ORD-1031",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "30/12/2026",
+    "currency": "USD",
+    "amount": "250.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "ORD-1032",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 31, 2026",
+    "currency": "USD",
+    "amount": "195.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "ORD-1033",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/29",
+    "currency": "USD",
+    "amount": "230.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "ORD-1034",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-30",
+    "currency": "USD",
+    "amount": "200.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "ORD-1035",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-27T10:00:00Z",
+    "currency": "USD",
+    "amount": "260.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "ORD-1036",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "27/12/2026",
+    "currency": "USD",
+    "amount": "230.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "ORD-1037",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 28, 2026",
+    "currency": "USD",
+    "amount": "210.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1038",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/27",
+    "currency": "USD",
+    "amount": "195.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "ORD-1039",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-28",
+    "currency": "USD",
+    "amount": "220.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "ORD-1040",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-26T12:00:00Z",
+    "currency": "USD",
+    "amount": "175.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "ORD-1041",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "",
+    "amount": "$1295.00",
+    "notes": "Unapproved peak-season surcharge"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "ORD-1042",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 22, 2026",
+    "currency": "",
+    "amount": "\u20ac893,52",
+    "notes": "Dimensional weight miscalculation"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "ORD-1043",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/23",
+    "currency": "GBP",
+    "amount": "929.13",
+    "notes": "Cross-dock handling billed twice on same line"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "ORD-1044",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-24",
+    "currency": "",
+    "amount": "CA$1003.38",
+    "notes": "Wrong zone tariff applied"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "ORD-1045",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-20T12:00:00Z",
+    "currency": "INR",
+    "amount": "50833.33",
+    "notes": "Uncontracted fuel multiplier"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "ORD-1046",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "USD",
+    "amount": "560.00",
+    "notes": "Re-delivery fee with no failed attempt"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "ORD-1047",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 22, 2026",
+    "currency": "EUR",
+    "amount": "393,52",
+    "notes": "Accessorial fee outside MSA"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "ORD-1048",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/23",
+    "currency": "",
+    "amount": "$315.00",
+    "notes": "Manual rate-card override"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "ORD-1049",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-22",
+    "currency": "USD",
+    "amount": "485.00",
+    "notes": "Cancelled before pickup; billed anyway"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "ORD-1050",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-23T12:00:00Z",
+    "currency": "USD",
+    "amount": "560.00",
+    "notes": "Order cancelled in ERP; carrier invoiced full lane"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "ORD-1051",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "USD",
+    "amount": "245.00",
+    "notes": "Customer cancelled; billing feed never reversed"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "ORD-1055",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 21, 2026",
+    "currency": "USD",
+    "amount": "420.00",
+    "notes": "Original freight invoice"
+  },
+  {
+    "invoice_id": "INV-0053B",
+    "order_id": "ORD-1055",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/22",
+    "currency": "USD",
+    "amount": "420.00",
+    "notes": "Duplicate re-billing under new invoice ID"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "ORD-1056",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-21",
+    "currency": "USD",
+    "amount": "340.00",
+    "notes": "Original freight invoice"
+  },
+  {
+    "invoice_id": "INV-0055B",
+    "order_id": "ORD-1056",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-22T12:00:00Z",
+    "currency": "USD",
+    "amount": "340.00",
+    "notes": "Duplicate re-billing under new invoice ID"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "ORD-1057",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "21/12/2026",
+    "currency": "USD",
+    "amount": "290.00",
+    "notes": "Original freight invoice"
+  },
+  {
+    "invoice_id": "INV-0057B",
+    "order_id": "ORD-1057",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 22, 2026",
+    "currency": "USD",
+    "amount": "290.00",
+    "notes": "Duplicate re-billing under new invoice ID"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "ORD-1058",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/21",
+    "currency": "USD",
+    "amount": "235.00",
+    "notes": "Original freight invoice"
+  },
+  {
+    "invoice_id": "INV-0059B",
+    "order_id": "ORD-1058",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-22",
+    "currency": "USD",
+    "amount": "235.00",
+    "notes": "Duplicate re-billing under new invoice ID"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "ORD-1059",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-26T12:00:00Z",
+    "currency": "USD",
+    "amount": "240.00",
+    "notes": "Standard invoice (carrier clock skewed)"
+  },
+  {
+    "invoice_id": "INV-0061",
+    "order_id": "ORD-1060",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "26/12/2026",
+    "currency": "USD",
+    "amount": "215.00",
+    "notes": "Original freight invoice"
+  },
+  {
+    "invoice_id": "INV-0062",
+    "order_id": "ORD-1060",
+    "carrier": "VORTEX",
+    "charge_type": "REFUND_CLAIM",
+    "invoice_date": "Dec 27, 2026",
+    "currency": "USD",
+    "amount": "680.00",
+    "notes": "Customer refund claim filed as lost-in-transit despite POD"
+  },
+  {
+    "invoice_id": "INV-0063",
+    "order_id": "ORD-9901",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-28",
+    "currency": "USD",
+    "amount": "$640.00",
+    "notes": "Unmatched carrier charge (no ERP order)"
+  },
+  {
+    "invoice_id": "INV-0064",
+    "order_id": "ORD-9999",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "29/12/2026",
+    "currency": "EUR",
+    "amount": "450,00",
+    "notes": "Foreign-currency invoice with missing ERP order"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "Dec 17, 2026",
+    "currency": "",
+    "amount": "$252.90",
+    "notes": "Standard freight billing (minor FX rounding)"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier": "APEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-24",
+    "currency": "EUR",
+    "amount": "263,89",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1018",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/23",
+    "currency": "",
+    "amount": "$180.00",
+    "notes": "Standard freight billing"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-29T06:59:59Z",
+    "currency": "USD",
+    "amount": "210.00",
+    "notes": "Late delivery freight"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1038",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026/12/27",
+    "currency": "USD",
+    "amount": "195.00",
+    "notes": "Pre-billed in-transit freight"
+  },
+  {
+    "invoice_id": "INV-BAD-01",
+    "order_id": "ORD-1003",
+    "carrier": "NORTH",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-25",
+    "currency": "JPY",
+    "amount": "54000",
+    "notes": "No FX rate configured for JPY"
+  },
+  {
+    "invoice_id": "INV-BAD-02",
+    "order_id": "ORD-1004",
+    "carrier": "VORTEX",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-26",
+    "currency": "USD",
+    "amount": "-120.00",
+    "notes": "Negative amount without credit-note type"
+  },
+  {
+    "invoice_id": "INV-BAD-03",
+    "order_id": "ORD-1006",
+    "carrier": "METRO",
+    "charge_type": "FREIGHT",
+    "invoice_date": "2026-12-27",
+    "currency": "USD",
+    "amount": "N/A",
+    "notes": "OCR extraction failed"
+  }
+]
